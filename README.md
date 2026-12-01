@@ -9,7 +9,6 @@ Dasktop 是一款面向 Windows 桌面的轻量整理工具。它通过可移动
 可以在 [GitHub Releases](https://github.com/TsingtaoLee/Dasktop/releases) 下载最新版安装包，完整更新记录见 [CHANGELOG.md](CHANGELOG.md)
 
 
-![Dasktop cover](docs/images/Dasktop_Cover.png)
 
 
 ## 产品定位
