@@ -8,7 +8,6 @@ Dasktop is a lightweight Windows desktop organizer. It uses movable, resizable B
 
 Download the latest installer from [GitHub Releases](https://github.com/TsingtaoLee/Dasktop/releases). See the full release history in [CHANGELOG.md](CHANGELOG.md).
 
-![Dasktop cover](docs/images/Dasktop_Cover.png)
 
 
 ## Positioning
